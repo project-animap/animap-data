@@ -1,0 +1,186 @@
+{
+  "meta": {
+    "schema_version": 1,
+    "language": "ja",
+    "fallback_chain": ["ja", "en"],
+    "generated_at": "2026-05-12T04:25:37Z",
+    "source": "https://animap.app",
+    "license": "CC BY-NC-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "cdn_base_url": "https://cdn.animap.app",
+    "counts": {
+      "subjects": 5,
+      "episodes": 1,
+      "locations": 5,
+      "scene_references": 4
+    }
+  },
+  "subjects": [
+    {
+      "bangumi_id": 1424,
+      "category": "tv",
+      "name": "けいおん！",
+      "origin_country": "JP",
+      "original_language": "ja",
+      "release_date": "2009-04-02"
+    },
+    {
+      "bangumi_id": 30619,
+      "category": "japaneseDrama",
+      "name": "孤独のグルメ",
+      "origin_country": "JP",
+      "original_language": "ja",
+      "release_date": "2012-01-05"
+    },
+    {
+      "bangumi_id": 94040,
+      "category": "tv",
+      "name": "無彩限のファントム・ワールド",
+      "origin_country": "JP",
+      "original_language": "ja",
+      "release_date": "2016-01-06"
+    },
+    {
+      "bangumi_id": 150775,
+      "category": "tv",
+      "name": "NEW GAME!",
+      "origin_country": "JP",
+      "original_language": "ja",
+      "release_date": "2016-07-04"
+    },
+    {
+      "bangumi_id": 262898,
+      "category": "movieVersion",
+      "name": "映画 ゆるキャン△",
+      "origin_country": "JP",
+      "original_language": "ja",
+      "release_date": "2022-07-01"
+    }
+  ],
+  "episodes": [
+    {
+      "id": "150775:ep:4",
+      "type": "ep",
+      "number": 4,
+      "name": "初めての･･･お給料･･･",
+      "air_date": "2016-07-25"
+    }
+  ],
+  "locations": [
+    {
+      "id": "111TpJSa",
+      "bangumi_id": 262898,
+      "name": "みのぶ自然の里キャンプ場 山サイト",
+      "description": "なでしこたちが作ったキャンプ場のモデル（管理棟を除く）。南アルプスの中に位置し、本館には大浴場があり宿泊も可能。キャンプ場は本館前の「柚子キャンプ場」と3km離れた「山キャンプ場」に分かれており、作中に登場する鉄骨ドーム下の「鉄骨キャンプ場」も含まれる。営業期間は4月〜11月、チェックイン13:00-17:00、チェックアウト11:00。基本宿泊料は1人1泊1100円、テント1張4400円（鉄骨キャンプ場は6600円）。",
+      "geo": {
+        "lat": 35.47234,
+        "lng": 138.402687
+      },
+      "country": "日本",
+      "region": "山梨県",
+      "city": "身延町",
+      "timezone": "Asia/Tokyo",
+      "scene_references": [
+        {
+          "image": {
+            "1280": "scene_reference/4e3d052e-2003-4ae3-940b-c779e3f15fe7/w1280.avif",
+            "320": "scene_reference/4e3d052e-2003-4ae3-940b-c779e3f15fe7/w320.avif",
+            "640": "scene_reference/4e3d052e-2003-4ae3-940b-c779e3f15fe7/w640.avif",
+            "original": "scene_reference/4e3d052e-2003-4ae3-940b-c779e3f15fe7/original.jpg"
+          },
+          "source_name": "甜食伯爵@anitabi",
+          "source_url": "https://www.anitabi.cn/map?pid=4jx3grw&c=138.4027,35.4723&z=8"
+        }
+      ]
+    },
+    {
+      "id": "116eteGp",
+      "bangumi_id": 30619,
+      "name": "みやこや",
+      "geo": {
+        "lat": 35.723627,
+        "lng": 139.638786
+      },
+      "country": "日本",
+      "region": "東京都",
+      "city": "中野区",
+      "timezone": "Asia/Tokyo",
+      "scene_references": [
+        {
+          "image": {
+            "1280": "scene_reference/aa247561-cfea-4113-b502-746db7b8ff58/w1280.avif",
+            "320": "scene_reference/aa247561-cfea-4113-b502-746db7b8ff58/w320.avif",
+            "640": "scene_reference/aa247561-cfea-4113-b502-746db7b8ff58/w640.avif",
+            "original": "scene_reference/aa247561-cfea-4113-b502-746db7b8ff58/original.jpg"
+          },
+          "source_name": "ひろぶろぐ（Hiro Blog）",
+          "source_url": "https://hirofun.com/food/18753/"
+        }
+      ]
+    },
+    {
+      "id": "116K2Bij",
+      "bangumi_id": 150775,
+      "name": "豚骨番長阿佐ヶ谷店界隈",
+      "geo": {
+        "lat": 35.70216,
+        "lng": 139.636062
+      },
+      "country": "日本",
+      "region": "東京都",
+      "city": "杉並区",
+      "timezone": "Asia/Tokyo",
+      "scene_references": [
+        {
+          "episode_id": "150775:ep:4",
+          "timecode": 157,
+          "image": {
+            "320": "scene_reference/906918ae-9d82-499a-917b-2f96649c42c5/w320.avif",
+            "original": "scene_reference/906918ae-9d82-499a-917b-2f96649c42c5/original.jpg"
+          },
+          "source_name": "anitabi",
+          "source_url": "https://www.anitabi.cn/map?pid=51i52yhpi&c=139.6361,35.7022&z=8"
+        }
+      ]
+    },
+    {
+      "id": "11A1v4LR",
+      "bangumi_id": 1424,
+      "name": "田井中家周辺",
+      "description": "田井中律の自宅周辺。",
+      "geo": {
+        "lat": 35.061988,
+        "lng": 135.78633
+      },
+      "country": "日本",
+      "region": "京都府",
+      "city": "京都市",
+      "timezone": "Asia/Tokyo",
+      "scene_references": [
+        {
+          "image": {
+            "320": "scene_reference/53973f88-640c-49e5-81ed-22abbb4f4e50/w320.avif",
+            "original": "scene_reference/53973f88-640c-49e5-81ed-22abbb4f4e50/original.jpg"
+          },
+          "source_name": "anitabi",
+          "source_url": "https://www.anitabi.cn/map?pid=25idmg4&c=135.7863,35.062&z=8"
+        }
+      ]
+    },
+    {
+      "id": "11csgeBZ",
+      "bangumi_id": 94040,
+      "name": "江ノ島駅付近",
+      "geo": {
+        "lat": 35.311422,
+        "lng": 139.488379
+      },
+      "country": "日本",
+      "region": "神奈川県",
+      "city": "藤沢市",
+      "timezone": "Asia/Tokyo",
+      "anitabi_id": "kpwkqh3og",
+      "scene_references": []
+    }
+  ]
+}

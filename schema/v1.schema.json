@@ -1,0 +1,215 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/project-animap/animap-data/blob/main/schema/v1.schema.json",
+  "title": "animap-data v1",
+  "description": "Per-language snapshot of the Animap scene-location dataset.",
+  "type": "object",
+  "required": ["meta", "subjects", "episodes", "locations"],
+  "additionalProperties": false,
+  "properties": {
+    "meta": { "$ref": "#/definitions/meta" },
+    "subjects": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/subject" }
+    },
+    "episodes": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/episode" }
+    },
+    "locations": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/location" }
+    }
+  },
+
+  "definitions": {
+    "meta": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "language",
+        "fallback_chain",
+        "generated_at",
+        "source",
+        "license",
+        "license_url",
+        "cdn_base_url",
+        "counts"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": { "type": "integer", "const": 1 },
+        "language": {
+          "type": "string",
+          "enum": ["en", "ja", "zh-Hans", "zh-Hant", "fr", "ko"]
+        },
+        "fallback_chain": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string" },
+          "description": "Locale codes associated with this language export."
+        },
+        "generated_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "RFC 3339 UTC timestamp of export start."
+        },
+        "source":      { "type": "string", "format": "uri" },
+        "license":     { "type": "string" },
+        "license_url": { "type": "string", "format": "uri" },
+        "cdn_base_url": {
+          "type": "string",
+          "format": "uri",
+          "description": "Prefix for image URLs. Build a full URL as cdn_base_url + '/' + image[size]."
+        },
+        "counts": {
+          "type": "object",
+          "required": ["subjects", "episodes", "locations", "scene_references"],
+          "additionalProperties": false,
+          "properties": {
+            "subjects":         { "type": "integer", "minimum": 0 },
+            "episodes":         { "type": "integer", "minimum": 0 },
+            "locations":        { "type": "integer", "minimum": 0 },
+            "scene_references": { "type": "integer", "minimum": 0 }
+          }
+        }
+      }
+    },
+
+    "subject": {
+      "type": "object",
+      "required": ["bangumi_id", "category", "name", "origin_country", "original_language"],
+      "additionalProperties": false,
+      "properties": {
+        "bangumi_id": {
+          "type": "integer",
+          "description": "Stable identifier from bangumi.tv."
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "tv", "ova", "movie", "movieVersion", "web", "tvSeries",
+            "comic", "animatedComic", "album", "artbook", "novel",
+            "game", "dlc",
+            "chineseDrama", "japaneseDrama", "westernDrama",
+            "other"
+          ]
+        },
+        "name":              { "type": "string" },
+        "origin_country":    { "type": "string", "pattern": "^[A-Z]{2}$" },
+        "original_language": { "type": "string" },
+        "release_date":      { "type": "string", "format": "date" }
+      }
+    },
+
+    "episode": {
+      "type": "object",
+      "required": ["id", "type", "number"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Composite key: '<bangumi_id>:<type>[:vol<volume>]:<number>'.",
+          "pattern": "^[0-9]+:[a-z]+(:vol[0-9]+)?:[0-9]+$"
+        },
+        "type": {
+          "type": "string",
+          "enum": ["ep", "book", "op", "ed", "sp", "movie", "pv", "mv", "visual", "event", "other"]
+        },
+        "number":   { "type": "integer", "minimum": 0 },
+        "volume":   { "type": "integer", "minimum": 0 },
+        "name":     { "type": "string" },
+        "air_date": { "type": "string", "format": "date" }
+      }
+    },
+
+    "location": {
+      "type": "object",
+      "required": [
+        "id", "bangumi_id", "name", "geo", "timezone", "scene_references"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "8-character stable string id; stable across exports.",
+          "pattern": "^[A-Za-z0-9]{8}$"
+        },
+        "bangumi_id": {
+          "type": "integer",
+          "description": "Subject this location belongs to. Matches subjects[].bangumi_id."
+        },
+        "name":        { "type": "string" },
+        "description": { "type": "string" },
+        "geo":         { "$ref": "#/definitions/geo" },
+        "country":     { "type": "string" },
+        "region":      { "type": "string" },
+        "city":        { "type": "string" },
+        "timezone":    { "type": "string", "description": "IANA timezone, e.g. Asia/Tokyo." },
+        "location_status": {
+          "type": "string",
+          "enum": ["demolished", "altered", "speculative", "fictional", "unknown"],
+          "description": "When set, the physical site is no longer faithful to the depicted scene."
+        },
+        "anitabi_id":  { "type": "string", "description": "Cross-reference to anitabi.cn point id." },
+        "content_sources": { "$ref": "#/definitions/contentSources" },
+        "scene_references": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/sceneReference" }
+        }
+      }
+    },
+
+    "geo": {
+      "type": "object",
+      "required": ["lat", "lng"],
+      "additionalProperties": false,
+      "properties": {
+        "lat": { "type": "number", "minimum": -90,  "maximum": 90 },
+        "lng": { "type": "number", "minimum": -180, "maximum": 180 }
+      }
+    },
+
+    "contentSources": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "geo":  { "type": "string", "description": "Source of geo data, e.g. 'anitabi'." },
+        "name": { "type": "string", "description": "Source of name/description content." }
+      }
+    },
+
+    "sceneReference": {
+      "type": "object",
+      "required": ["image"],
+      "additionalProperties": false,
+      "properties": {
+        "episode_id": {
+          "type": "string",
+          "description": "Matches episodes[].id when set."
+        },
+        "timecode": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Seconds from the episode's start; absent for non-temporal media."
+        },
+        "image":       { "$ref": "#/definitions/imageMap" },
+        "source_name": { "type": "string" },
+        "source_url":  { "type": "string", "format": "uri" }
+      }
+    },
+
+    "imageMap": {
+      "type": "object",
+      "minProperties": 1,
+      "description": "Flat map of image size to storage key, relative to meta.cdn_base_url.",
+      "properties": {
+        "original": { "type": "string" }
+      },
+      "patternProperties": {
+        "^[0-9]+$": { "type": "string" }
+      },
+      "additionalProperties": false
+    }
+  }
+}
