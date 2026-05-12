@@ -1,0 +1,88 @@
+animap-data -- public dataset of ACG scene-location records
+
+Copyright (c) Animap contributors
+SPDX-License-Identifier: CC-BY-NC-SA-4.0
+
+This public snapshot is a collection of materials derived from multiple
+sources. Except where a field-specific source notice below says otherwise,
+Animap's contributions to the dataset metadata are licensed under the
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+License (CC BY-NC-SA 4.0).
+
+Canonical legal code:
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+Official Simplified Chinese legal code:
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.zh-hans
+
+Human-readable deed:
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Simplified Chinese deed:
+https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans
+
+The CC BY-NC-SA 4.0 legal code above takes precedence over this notice. The
+summary below is informational only.
+
+You are free to:
+
+- Share: copy and redistribute the material in any medium or format.
+- Adapt: remix, transform, and build upon the material.
+
+Under the following terms:
+
+- Attribution: You must give appropriate credit, provide a link to
+  the license, and indicate if changes were made. You may do so in
+  any reasonable manner, but not in any way that suggests the
+  licensor endorses you or your use.
+
+- NonCommercial: You may not use the material for commercial
+  purposes.
+
+- ShareAlike: If you remix, transform, or build upon the material,
+  you must distribute your contributions under the same license as
+  the original.
+
+- No additional restrictions: You may not apply legal terms or
+  technological measures that legally restrict others from doing
+  anything the license permits.
+
+Suggested attribution:
+
+"Animap contributors (https://animap.app), CC BY-NC-SA 4.0"
+
+When practical, include a link to the specific animap-data release used.
+When displaying an individual scene reference, also retain and display that
+record's source_name and source_url.
+
+Third-party source notices:
+
+Location and scene-reference metadata is derived from anitabi.cn and remains
+subject to CC BY-NC-SA 4.0. anitabi's API documentation also recommends
+retaining source/origin attribution for scene references. See:
+https://github.com/anitabi/anitabi.cn-document/blob/main/api.md
+
+Subject and episode metadata is derived from Bangumi (bgm.tv). Bangumi's
+copyright notice states that item information is user-contributed under a
+Creative Commons BY-SA license and that copyright remains with the creators.
+Bangumi-derived subject and episode fields remain subject to those terms. See:
+https://bgm.tv/about/copyright
+
+Because the full snapshot includes CC BY-NC-SA 4.0 material, commercial use of
+the full snapshot is not permitted under these notices. Reuse of individual
+field groups may require following the corresponding source license above.
+
+Notices:
+
+- No warranties are given. The license may not give you all of the
+  permissions necessary for your intended use. Other rights such as
+  publicity, privacy, or moral rights may limit how you use the
+  material.
+- This notice applies only to rights that Animap contributors can license.
+  It does not relicense upstream materials beyond their source terms and does
+  not grant rights to third-party materials outside Animap's control.
+- Image resources referenced via meta.cdn_base_url + image[*] are outside the
+  scope of this dataset license, and their rights status may vary by resource.
+  Storage keys are provided only for reference and lookup. Before accessing,
+  using, or redistributing related resources, confirm that you have the required
+  permissions.
