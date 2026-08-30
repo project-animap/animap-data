@@ -95,10 +95,12 @@ Top-level shape:
       "region": "東京都",
       "city": "世田谷区",
       "timezone": "Asia/Tokyo",
+      "source_name": "<username>@animap", // optional, contributor credit
       "scene_references": [
         {
           "episode_id": "364450:ep:1", // optional, points to episodes[].id
-          "timecode": 145, // optional, seconds
+          "timecode": 145, // optional, seconds; mutually exclusive with page
+          "page": 12, // optional, page number for book-type subjects
           "image": {
             // build URL as meta.cdn_base_url + "/" + value
             "original": "scene_reference/<uuid>/original.jpg",
@@ -106,7 +108,7 @@ Top-level shape:
             "640": "scene_reference/<uuid>/w640.avif",
             "1280": "scene_reference/<uuid>/w1280.avif",
           },
-          "source_name": "<nick>@anitabi",
+          "source_name": "<nick>@anitabi", // or "<username>@animap" when user-contributed
           "source_url": "https://...",
         },
       ],
@@ -152,8 +154,8 @@ CC BY-NC-SA 4.0 material and is therefore non-commercial only.
   - **Dataset-level.** Credit
     **"Animap contributors (https://animap.app)"** and link to this dataset's
     release page.
-  - **Per-scene (strongly recommended).** When showing a `scene_reference`,
-    also display its `source_name` and link to `source_url`.
+  - **Per-item (strongly recommended).** When showing a `scene_reference`
+    or a location, also display its `source_name` and link to `source_url`.
 - **NonCommercial only.** Commercial use of the full snapshot is not permitted.
 - **ShareAlike.** Derivative works must follow the ShareAlike terms of the
   applicable source field groups.
@@ -170,6 +172,7 @@ license terms.
 | --------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- | --------------- |
 | `locations.*` (partial), `scene_references.*` | [anitabi.cn](https://anitabi.cn) — see its [API documentation](https://github.com/anitabi/anitabi.cn-document/blob/main/api.md) | CC BY-NC-SA 4.0 |
 | `subjects.*` (partial), `episodes.*`          | [Bangumi (bgm.tv)](https://bangumi.tv/)                                                                                         | CC BY-SA        |
+| `locations.*`, `scene_references.*` credited `@animap` | Animap contributors ([animap.app](https://animap.app)), named in `source_name`                                        | CC BY-NC-SA 4.0 |
 | Multilingual cleanup / translation            | Animap data processing.                                                                                                         | —               |
 
 Multilingual cleanup and translation are part of Animap's data processing

@@ -2,7 +2,7 @@
   "meta": {
     "schema_version": 1,
     "language": "ja",
-    "generated_at": "2026-05-12T04:25:37Z",
+    "generated_at": "2026-08-30T10:16:16Z",
     "source": "https://animap.app",
     "license": "CC BY-NC-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
@@ -19,16 +19,20 @@
       "bangumi_id": 1424,
       "category": "tv",
       "name": "けいおん！",
-      "aliases": ["轻音！", "K-ON!", "keion!"],
+      "aliases": [
+        "轻音！",
+        "K-ON!",
+        "keion!"
+      ],
       "overview": "春、新入生がクラブを決めるころ。田井中律(たいなか りつ)は幼馴染の秋山澪(あきやま みお)を連れて軽音部の見学へ行く。しかし部員全員が卒業してしまった軽音部は、あらたに4人の部員が集まらないと廃部になってしまうという。琴吹紬(ことぶき つむぎ)という仲間を加えて、最後の一人をさがしているころ、｢軽音部｣を軽い音楽(口笛など)と勘違いしていた楽器初心者・平沢唯(ひらさわ ゆい)が入部してくる。",
       "origin_country": "JP",
       "original_language": "ja",
       "release_date": "2009-04-02",
       "poster": {
-        "original": "subject-poster/1a8b5242-561b-4d12-8da4-cc9ce7d087b4/original.jpg",
         "160": "subject-poster/1a8b5242-561b-4d12-8da4-cc9ce7d087b4/w160.avif",
         "320": "subject-poster/1a8b5242-561b-4d12-8da4-cc9ce7d087b4/w320.avif",
-        "480": "subject-poster/1a8b5242-561b-4d12-8da4-cc9ce7d087b4/w480.avif"
+        "480": "subject-poster/1a8b5242-561b-4d12-8da4-cc9ce7d087b4/w480.avif",
+        "original": "subject-poster/1a8b5242-561b-4d12-8da4-cc9ce7d087b4/original.jpg"
       },
       "info": {
         "director": "山田尚子",
@@ -40,17 +44,25 @@
       "bangumi_id": 30619,
       "category": "japaneseDrama",
       "name": "孤独のグルメ",
-      "aliases": ["孤独的美食家", "Kodoku no Gurume", "Kodoku no Gourmet", "孤独のグルメ全話イッキ見！", "고독한 미식가 연말 SP 교토, 나고야 출장편", "美食不孤單", "The Solitary Gourmet"],
+      "aliases": [
+        "孤独的美食家",
+        "Kodoku no Gurume",
+        "Kodoku no Gourmet",
+        "孤独のグルメ全話イッキ見！",
+        "고독한 미식가 연말 SP 교토, 나고야 출장편",
+        "美食不孤單",
+        "The Solitary Gourmet"
+      ],
       "overview": "個人で輸入雑貨商を営む男・“井之頭五郎（いのがしら ごろう）”は、商用で日々いろいろな街を訪れる。\n\nそして一人、ふと立ち寄った店で食事をする。",
       "origin_country": "JP",
       "original_language": "ja",
       "release_date": "2012-01-05",
       "poster": {
-        "original": "subject-poster/1cde9889-f381-47b2-8cc2-1e6793e644bd/original.jpg",
         "160": "subject-poster/1cde9889-f381-47b2-8cc2-1e6793e644bd/w160.avif",
         "320": "subject-poster/1cde9889-f381-47b2-8cc2-1e6793e644bd/w320.avif",
         "480": "subject-poster/1cde9889-f381-47b2-8cc2-1e6793e644bd/w480.avif",
-        "640": "subject-poster/1cde9889-f381-47b2-8cc2-1e6793e644bd/w640.avif"
+        "640": "subject-poster/1cde9889-f381-47b2-8cc2-1e6793e644bd/w640.avif",
+        "original": "subject-poster/1cde9889-f381-47b2-8cc2-1e6793e644bd/original.jpg"
       },
       "info": {
         "director": "溝口憲司、宝来忠昭",
@@ -63,16 +75,22 @@
       "bangumi_id": 94040,
       "category": "tv",
       "name": "無彩限のファントム・ワールド",
-      "aliases": ["無彩限のファントム・ワールド", "Musaigen no Phantom World", "无彩限的怪异世界", "无色的幻影世界", "무채한의 팬텀 월드"],
+      "aliases": [
+        "無彩限のファントム・ワールド",
+        "Musaigen no Phantom World",
+        "无彩限的怪异世界",
+        "无色的幻影世界",
+        "무채한의 팬텀 월드"
+      ],
       "overview": "『ファントム』――それは幽霊・妖怪・UMAなど、人々がそれまで〝幻〟だと思い続けてきた存在。 そのファントムに対抗するため学園に設置された『脳機能エラー対策室』。 そこに所属する一条晴彦は、先輩の川神舞と共にファントム退治に日々悪戦苦闘していた。 そんな彼らの元に、今日もまた依頼が飛び込んでくる――。",
       "origin_country": "JP",
       "original_language": "ja",
       "release_date": "2016-01-06",
       "poster": {
-        "original": "subject-poster/2f798c25-da70-41aa-93f9-dababd439e1c/original.jpg",
         "160": "subject-poster/2f798c25-da70-41aa-93f9-dababd439e1c/w160.avif",
         "320": "subject-poster/2f798c25-da70-41aa-93f9-dababd439e1c/w320.avif",
-        "480": "subject-poster/2f798c25-da70-41aa-93f9-dababd439e1c/w480.avif"
+        "480": "subject-poster/2f798c25-da70-41aa-93f9-dababd439e1c/w480.avif",
+        "original": "subject-poster/2f798c25-da70-41aa-93f9-dababd439e1c/original.jpg"
       },
       "info": {
         "director": "石原立也",
@@ -83,36 +101,59 @@
       "bangumi_id": 150775,
       "category": "tv",
       "name": "NEW GAME!",
-      "aliases": ["ニューゲーム!", "ニューゲーム", "Nyū Gēmu", "뉴게임", "New Game!"],
+      "aliases": [
+        "ニューゲーム!",
+        "ニューゲーム",
+        "Nyū Gēmu",
+        "뉴게임",
+        "New Game!"
+      ],
       "overview": "高校を卒業して、幼い頃に夢中になって遊んでいたゲームを作った制作会社「イーグルジャンプ」へ入社した青葉は、そこでそのゲームのキャラクターデザイナーを務めていた八神コウと出会う。 憧れの人の下で働くことになった青葉は、初めてのお仕事に戸惑いながらも、コウを始め個性的な先輩社員に助けられながら少しずつ成長していく。 ゲーム会社で働く女の子たちの日常を描いたお仕事ガールズコメディが今、幕を開ける！",
       "origin_country": "JP",
       "original_language": "ja",
       "release_date": "2016-07-04",
       "poster": {
-        "original": "subject-poster/1f9c1c42-7917-4b13-a8af-85be3eef742b/original.jpg",
         "160": "subject-poster/1f9c1c42-7917-4b13-a8af-85be3eef742b/w160.avif",
-        "320": "subject-poster/1f9c1c42-7917-4b13-a8af-85be3eef742b/w320.avif"
+        "320": "subject-poster/1f9c1c42-7917-4b13-a8af-85be3eef742b/w320.avif",
+        "original": "subject-poster/1f9c1c42-7917-4b13-a8af-85be3eef742b/original.jpg"
       },
       "info": {
         "director": "藤原佳幸",
-        "original_work": "得能正太郎(芳文社「まんがタイムきららキャラット」連載)"
+        "original_work": "得能正太郎（芳文社「まんがタイムきららキャラット」連載）"
       }
     },
     {
       "bangumi_id": 262898,
       "category": "movieVersion",
       "name": "映画 ゆるキャン△",
-      "aliases": ["映画「ゆるキャン△」", "Eiga Yuru Camp", "Laid-Back Camp: Movie", "Yuru Camp△: Movie", "Yuru Camp△ Movie", "Eiga Yurukyan△", "Eiga Yuru Camp△", "映画　ゆるキャン△", "Yurucamp Movie", "Yuru Camp Movie", "摇曳露营Δ 剧场版", "剧场版 摇曳露营Δ", "剧场版 摇曳露营", "剧场版 摇曳露营△", "摇曳露营△ 剧场版", "유루캠△ 극장판"],
+      "aliases": [
+        "映画「ゆるキャン△」",
+        "Eiga Yuru Camp",
+        "Laid-Back Camp: Movie",
+        "Yuru Camp△: Movie",
+        "Yuru Camp△ Movie",
+        "Eiga Yurukyan△",
+        "Eiga Yuru Camp△",
+        "映画　ゆるキャン△",
+        "Yurucamp Movie",
+        "Yuru Camp Movie",
+        "摇曳露营Δ 剧场版",
+        "剧场版 摇曳露营Δ",
+        "剧场版 摇曳露营",
+        "剧场版 摇曳露营△",
+        "摇曳露营△ 剧场版",
+        "유루캠△ 극장판"
+      ],
       "overview": "これは、少し先の冬からはじまる物語。  志摩リンは故郷の山梨を離れ、名古屋のちいさな出版社に就職し、一人暮らしをしていた。  とある週末、ツーリングの計画を立てていたところに、  高校時代の友人・大垣千明から唐突にメッセージが届く。  「今、名古屋にいるんだが」  山梨の観光推進機構に勤める千明は、数年前に閉鎖された施設の再開発計画を担当していた。  「こんなに広い敷地なら、キャンプ場にでもすればいいじゃん」  そんなリンの何気ない一言から、動き出す千明。  東京のアウトドア店で働く各務原なでしこ、  地元・山梨の小学校教師となった犬山あおい、  横浜のトリミングサロンで働く斉藤恵那。  かつてのキャンプ仲間が集まり、キャンプ場開発計画が始動する。  キャンプでつながった五人が、今だからできることに挑む、  アウトドア系ガールズストーリーの幕が上がる。",
       "origin_country": "JP",
       "original_language": "ja",
       "release_date": "2022-07-01",
       "poster": {
-        "original": "subject-poster/8a8934c4-284f-4f85-adbe-aff41765d880/original.jpg",
         "160": "subject-poster/8a8934c4-284f-4f85-adbe-aff41765d880/w160.avif",
         "320": "subject-poster/8a8934c4-284f-4f85-adbe-aff41765d880/w320.avif",
         "480": "subject-poster/8a8934c4-284f-4f85-adbe-aff41765d880/w480.avif",
-        "640": "subject-poster/8a8934c4-284f-4f85-adbe-aff41765d880/w640.avif"
+        "640": "subject-poster/8a8934c4-284f-4f85-adbe-aff41765d880/w640.avif",
+        "original": "subject-poster/8a8934c4-284f-4f85-adbe-aff41765d880/original.jpg"
       },
       "info": {
         "director": "京極義昭",
@@ -173,10 +214,10 @@
       "scene_references": [
         {
           "image": {
-            "1280": "scene_reference/aa247561-cfea-4113-b502-746db7b8ff58/w1280.avif",
-            "320": "scene_reference/aa247561-cfea-4113-b502-746db7b8ff58/w320.avif",
-            "640": "scene_reference/aa247561-cfea-4113-b502-746db7b8ff58/w640.avif",
-            "original": "scene_reference/aa247561-cfea-4113-b502-746db7b8ff58/original.jpg"
+            "1280": "scene_reference/50892d1f-94c0-4399-9b2a-e9cfcfc1cfd2/w1280.avif",
+            "320": "scene_reference/50892d1f-94c0-4399-9b2a-e9cfcfc1cfd2/w320.avif",
+            "640": "scene_reference/50892d1f-94c0-4399-9b2a-e9cfcfc1cfd2/w640.avif",
+            "original": "scene_reference/50892d1f-94c0-4399-9b2a-e9cfcfc1cfd2/original.webp"
           },
           "source_name": "ひろぶろぐ（Hiro Blog）",
           "source_url": "https://hirofun.com/food/18753/"

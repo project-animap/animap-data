@@ -92,10 +92,12 @@ shasum -a 256 -c SHA256SUMS --ignore-missing
       "region": "東京都",
       "city": "世田谷区",
       "timezone": "Asia/Tokyo",
+      "source_name": "<username>@animap", // 可选，投稿者署名
       "scene_references": [
         {
           "episode_id": "364450:ep:1", // 可选，指向 episodes[].id
-          "timecode": 145, // 可选，单位为秒
+          "timecode": 145, // 可选，单位为秒；与 page 互斥
+          "page": 12, // 可选，书籍类作品的页码
           "image": {
             // 拼接 URL：meta.cdn_base_url + "/" + 值
             "original": "scene_reference/<uuid>/original.jpg",
@@ -103,7 +105,7 @@ shasum -a 256 -c SHA256SUMS --ignore-missing
             "640": "scene_reference/<uuid>/w640.avif",
             "1280": "scene_reference/<uuid>/w1280.avif",
           },
-          "source_name": "<nick>@anitabi",
+          "source_name": "<nick>@anitabi", // 用户投稿时为 "<username>@animap"
           "source_url": "https://...",
         },
       ],
@@ -147,8 +149,8 @@ https://cdn.animap.app + / + scene_reference/<uuid>/w640.avif
   - **数据集层。** 注明
     **"Animap contributors (https://animap.app)"** 并附本数据集
     release 页面的链接。
-  - **单条场景层（强烈建议）。** 展示某条 `scene_reference` 时，
-    同时显示该条的 `source_name` 并链接到 `source_url`。
+  - **单条层（强烈建议）。** 展示某条 `scene_reference` 或地点时，
+    同时显示其 `source_name` 并链接到 `source_url`。
 - **仅限非商业用途。**
 - **相同方式共享。** 衍生作品须遵守对应来源字段的 ShareAlike 条款。
 
@@ -163,6 +165,7 @@ https://cdn.animap.app + / + scene_reference/<uuid>/w640.avif
 | ------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- | --------------- |
 | `locations.*`（部分）、`scene_references.*` | [anitabi.cn](https://anitabi.cn) — 参考其 [API 文档](https://github.com/anitabi/anitabi.cn-document/blob/main/api.md) | CC BY-NC-SA 4.0 |
 | `subjects.*`（部分）、`episodes.*`          | [Bangumi (bgm.tv)](https://bangumi.tv/)                                                                               | CC BY-SA        |
+| 署名为 `@animap` 的 `locations.*`、`scene_references.*` | Animap 投稿者（[animap.app](https://animap.app)），具名于 `source_name`                                     | CC BY-NC-SA 4.0 |
 | 多语言整理 / 翻译                           | Animap 项目的数据处理流程。                                                                                           | —               |
 
 多语言整理与翻译是 Animap 数据处理流程的一部分，其中部分文本处理步骤
